@@ -208,4 +208,6 @@ button:hover {
     margin-bottom: 20px;
     text-align: center;
     font-size: clamp(28px, 5vw, 42px);
+    align-items: center;
+
 }
